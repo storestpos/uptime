@@ -1,7 +1,7 @@
 url: https://api.storest.io/api/v1/payment/status
 status: degraded
 code: 522
-responseTime: 19729
-lastUpdated: 2026-12-13T09:59:28.364Z
+responseTime: 19551
+lastUpdated: 2026-12-14T10:37:56.328Z
 startTime: 2022-04-27T15:39:17.000Z
 generator: Upptime <https://github.com/upptime/upptime>
