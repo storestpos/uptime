@@ -5,18 +5,19 @@
     "icon": "https://raw.githubusercontent.com/storestpos/uptime/master/assets/icon.svg",
     "slug": "api",
     "status": "degraded",
-    "uptime": "9.87%",
+    "uptime": "9.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 18973,
-    "timeDay": 19494,
-    "timeWeek": 19611,
-    "timeMonth": 19637,
+    "timeDay": 19617,
+    "timeWeek": 19642,
+    "timeMonth": 19636,
     "timeYear": 18863,
     "dailyMinutesDown": {
-      "2026-12-23": 298,
+      "2026-12-24": 304,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -379,8 +380,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://raw.githubusercontent.com/storestpos/uptime/master/assets/icon.svg",
     "slug": "application",
     "status": "down",
-    "uptime": "1.86%",
+    "uptime": "1.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 298,
+      "2026-12-24": 304,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -763,8 +764,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -773,18 +773,19 @@
     "icon": "https://raw.githubusercontent.com/storestpos/uptime/master/assets/icon.svg",
     "slug": "website",
     "status": "degraded",
-    "uptime": "9.87%",
+    "uptime": "9.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 18989,
-    "timeDay": 19733,
-    "timeWeek": 19679,
-    "timeMonth": 19648,
-    "timeYear": 18851,
+    "time": 18987,
+    "timeDay": 19383,
+    "timeWeek": 19635,
+    "timeMonth": 19640,
+    "timeYear": 18850,
     "dailyMinutesDown": {
-      "2026-12-23": 298,
+      "2026-12-24": 304,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1147,8 +1148,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -1163,12 +1163,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 18871,
-    "timeDay": 19776,
-    "timeWeek": 19580,
-    "timeMonth": 19594,
+    "timeDay": 19692,
+    "timeWeek": 19645,
+    "timeMonth": 19597,
     "timeYear": 18813,
     "dailyMinutesDown": {
-      "2026-12-23": 298,
+      "2026-12-24": 304,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1531,8 +1532,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   }
 ]
